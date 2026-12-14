@@ -1,4 +1,4 @@
-const CACHE_NAME = "tarifas-pro-v3";
+const CACHE_NAME = "tarifas-pro-v3.2";
 
 const FILES_TO_CACHE = [
   "./",
